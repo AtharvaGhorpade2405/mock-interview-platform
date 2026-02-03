@@ -1,0 +1,19 @@
+[project]
+name = "ai-mock-interviewer"
+version = "0.1.0"
+description = "CLI Mock Interviewer with VAD and FastAPI"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+    "requests",
+    "groq",
+    "edge-tts",      # <--- NEW: High quality free TTS
+    "nest-asyncio",  # <--- NEW: Handles async loops
+    "sounddevice",
+    "soundfile",
+    "numpy",
+    "python-dotenv",
+    "scipy"
+]
