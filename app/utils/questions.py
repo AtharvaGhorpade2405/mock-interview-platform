@@ -1,0 +1,72 @@
+QUESTION_BANK = {
+    "Root Cause Analysis": [
+        "Tata Cliq: Website bounce rate has increased by 25%.",
+        "UpGrad: Certification completion rate has decreased by 18%.",
+        "Zomato: Average rating for restaurants has dropped by 10%.",
+        "Rapido: Rider rating has dropped by 10%.",
+        "Unacademy: Daily active user count has decreased by 20%.",
+        "MakeMyTrip: Flight ticket cancellation rate has risen by 18%.",
+        "Swiggy: Orders dropped by 30% in Bangalore.",
+        "Urban Company: Service completion rate has fallen by 18%.",
+        "Ola: Number of rides completed have dropped by 15%.",
+        "PharmEasy: Order fulfillment rate has decreased by 12%.",
+        "Nykaa: Customer satisfaction score has decreased by 15%.",
+        "Amazon: Noticeable 20% drop in daily active users in India.",
+        "Paytm: Monthly active user count has decreased by 25%.",
+        "Pepperfry: Average order delivery time has risen by 30%."
+    ],
+    "Product Metrics": [
+        "Pinterest: Define success metrics for the 'Pin' feature.",
+        "Twitter: Measure the success of the Retweet feature.",
+        "Google: Metrics to determine the effectiveness of Google Search.",
+        "Spotify: Metrics for the new 'Social Sharing' feature.",
+        "Google Maps: Measuring success of route planning accuracy.",
+        "LinkedIn: Metrics for the job posting feature.",
+        "Duolingo: Key metrics to track for daily language learning.",
+        "Airbnb: Key metrics for an Airbnb Host dashboard.",
+        "Netflix: Key metric for the 'My List' feature.",
+        "Snapchat: Metrics for the Stories feature.",
+        "Uber: Metrics for the ride-sharing driver app.",
+        "YouTube: Metrics for the recommendation algorithm performance."
+    ],
+    "Guesstimates": [
+        "Netflix: How much data is consumed by Netflix users worldwide in a day?",
+        "Amazon: How many items are sold on Amazon.in in a day?",
+        "Dream11: How many active users does Dream11 have during the IPL season?",
+        "Ola: Estimate the number of rides taken in Bangalore daily.",
+        "Cure.fit: Estimate the number of users attending live classes globally.",
+        "OYO: Estimate the occupancy rate in Goa during peak season.",
+        "BigBasket: How many orders are fulfilled in Pune on a weekday?",
+        "Google: Estimate the daily volume of searches in the US.",
+        "Swiggy: Average daily number of meals delivered in Mumbai.",
+        "Blinkit: Total weight of groceries delivered in a day in India.",
+        "Zomato: How many orders does Zomato fulfill on a Saturday in Delhi?",
+        "Flipkart: Total value of electronics sold during a Big Billion Day sale."
+    ],
+    "Product Improvement": [
+        "Spotify: How will you improve ads on Spotify?",
+        "Amazon Alexa: Deliver superior sound quality to compete with market leaders.",
+        "WhatsApp: Improve WhatsApp for business accounts.",
+        "Hotstar: Improve the IPL viewing experience.",
+        "YouTube: Improve YouTube for creators.",
+        "Udemy: Improve Udemy for learners above age 50.",
+        "Swiggy: Improve delivery services speed and reliability.",
+        "Instagram: Improve Reels engagement.",
+        "Kindle: Enhance display quality and reading experience.",
+        "Facebook: Improve Facebook Marketplace trust.",
+        "Netflix: Improve the Watch Party feature.",
+        "Google Maps: Improve the navigation experience for pedestrians."
+    ],
+    "Product Design": [
+        "Fiverr: How would you design Fiverr for India?",
+        "Google Home: How would you design Google Home Mini for blind people?",
+        "Travel App: Design a mobile app that simplifies booking domestic travel packages.",
+        "Public Transport: Design a mobile app that provides real-time info about public transport.",
+        "Charity App: Design a mobile app that allows users to donate to charities and track impact.",
+        "Women's Safety: Design a mobile app that empowers Indian women.",
+        "Vehicle Marketplace: Design an online marketplace for used vehicles in India.",
+        "Social Networking: Design a social networking app specifically for Indian college students.",
+        "Home Automation: Design a smart home automation system for middle-class Indian households.",
+        "Education: Design a platform for Indian students to discover scholarships."
+    ]
+}

@@ -90,17 +90,29 @@ def record_audio_vad(threshold):
     return filename
 
 def main():
+
     print("=== AI Mock Interview Platform ===")
     threshold = calibrate_noise()
 
-    print("1. Product Design")
-    print("2. Product Improvement")
-    print("3. Product Metrics")
-    choice = input("Select interview type (1-3): ")
-    types = { "1": "Product Design", "2": "Product Improvement", "3": "Product Metrics"}
-    interview_type = types.get(choice, "Product Design")
+    print("1. Root Cause Analysis") # Changed names to match keys
+    print("2. Product Metrics")
+    print("3. Guesstimates")
+    print("4. Product Improvement")
+    print("5. Product Design")
+    
+    choice = input("Select interview type (1-5): ")
+    
+    # EXACT KEYS from questions.py
+    types = {
+        "1": "Root Cause Analysis",
+        "2": "Product Metrics",
+        "3": "Guesstimates",
+        "4": "Product Improvement",
+        "5": "Product Design"
+    }
+    
+    interview_type = types.get(choice, "Root Cause Analysis") # Default fallback
 
-    # 1. Start Session
     print(f"\n🚀 Starting {interview_type} Interview...")
     try:
         res = requests.post(f"{API_URL}/start_interview", data={"interview_type": interview_type})
